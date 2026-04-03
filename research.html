@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Research publications and topics." />
+    <title>Research · Portfolio</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="site-logo" href="index.html">Portfolio<span>.</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="links.html">Links</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="layout">
+      <h1 class="page-title">Research</h1>
+      <p class="lead">
+        Papers, posters, talks, and ongoing directions. Bibliography-style links can live here or on
+        the Links page.
+      </p>
+
+      <div class="card-grid">
+        <article class="card">
+          <p class="meta">Publication · Year</p>
+          <h2>Paper title (placeholder)</h2>
+          <p>Authors, venue, DOI or arXiv — replace with real citations.</p>
+        </article>
+        <article class="card">
+          <p class="meta">Talk · Year</p>
+          <h2>Talk title (placeholder)</h2>
+          <p>Event, location, slides or recording link.</p>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> · Portfolio skeleton</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>

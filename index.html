@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Portfolio — introduction and contact." />
+    <title>Home · Portfolio</title>
+    <link rel="stylesheet" href="assets/css/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <a class="site-logo" href="index.html">Portfolio<span>.</span></a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="education.html">Education</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="links.html">Links</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="layout">
+      <h1 class="page-title">Welcome</h1>
+      <p class="lead">
+        Short introduction goes here — who you are, what you focus on, and what visitors should do
+        next (e.g. read research, view projects, or get in touch).
+      </p>
+
+      <section class="hero" aria-label="Profile and contact">
+        <div>
+          <section class="card" style="margin-bottom: 1rem">
+            <h2 class="page-title" style="font-size: 1.25rem; margin-bottom: 0.75rem">About</h2>
+            <p style="margin: 0; color: var(--text-muted)">
+              Expand this block with your story, skills snapshot, and optional CV download link once
+              content is ready.
+            </p>
+          </section>
+          <dl class="contact-list">
+            <dt>Email</dt>
+            <dd><a href="mailto:you@example.com">you@example.com</a></dd>
+            <dt>Location</dt>
+            <dd>City, Region</dd>
+            <dt>Profiles</dt>
+            <dd><a href="links.html">Directory →</a></dd>
+          </dl>
+        </div>
+        <div class="hero__visual" role="img" aria-label="Profile photo placeholder">
+          Image: headshot or banner<br />
+          (replace with &lt;img&gt;)
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> · Portfolio skeleton</p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
